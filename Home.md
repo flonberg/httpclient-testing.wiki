@@ -1,3 +1,5 @@
 Welcome to the httpclient-testing wiki!
 
-[[assets/fourpillars.png]]
+[[assets/fourPillars.png]]
+![](./assets/fourPillars.png)
+[[https://github.com/flonberg/httpclient-testing/src/assets/fourPillars.png|alt=octocat]]
