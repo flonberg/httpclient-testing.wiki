@@ -1,3 +1,3 @@
 Welcome to the httpclient-testing wiki!
 
-[[images/myimage.jpg]]
+[[assets/fourpillars.png]]
